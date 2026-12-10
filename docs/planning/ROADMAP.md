@@ -39,7 +39,7 @@
 | P0-G-03 | 进度恢复入口 | PROJECT_PROGRESS.md | F-32 | — | 草稿完成 |
 | P0-G-04 | 资产盘点：已有代码、Edge 多店铺启动方案、独立 Skill、历史文档（保留原件，建 Git） | 盘点清单（建议并入 PROJECT_MASTER.md） | F-29, F-35 | Q-02 Q-03 Q-04 Q-05 | 未开始，等资料 |
 | P0-G-05 | 环境确认：服务器、网络、终端电脑、Git 托管 | DEPLOYMENT.md 草稿 | F-41 | Q-05 Q-06 | 部分完成：DEPLOYMENT.md 草稿（单机起步、配置建议、风险、Git 说明），待 Q-31、Q-05 |
-| P0-A-01 | 最小架构 | ARCHITECTURE.md、DECISIONS.md（首批 ADR） | F-12, F-19, F-21 | P0-G-04 | 草稿完成（ARCHITECTURE.md、DECISIONS.md ADR-001~012），待审批 |
+| P0-A-01 | 最小架构 | ARCHITECTURE.md、DECISIONS.md（首批 ADR） | F-12, F-19, F-21 | P0-G-04 | ADR-001~012 已批准（2026-12-10）；ARCHITECTURE.md 草稿待审批 |
 | P0-A-02 | 数据模型草案 | DATABASE_DESIGN.md、FIELD_DICTIONARY.md 骨架 | F-04, F-05 | P0-R-02 | 草稿完成（DATABASE_DESIGN.md、FIELD_DICTIONARY.md 骨架），待审批 |
 | P0-R-01 | 平台与店铺盘点（首期 7 个平台 20 家店：店铺 ID、主体、账号角色、授权状态、业务量） | PLATFORM_RESEARCH.md | F-02 | Q-08 Q-20 | 清单已有（data/店铺清单_脱敏.xlsx），待补 ID 与授权 |
 | P0-R-02 | 平台调研清单（售后页面逐页调研模板，默认只读） | PLATFORM_RESEARCH.md | F-03, F-10 | P0-R-01 | 模板与页面清单完成（PLATFORM_RESEARCH.md），待实地调研 |

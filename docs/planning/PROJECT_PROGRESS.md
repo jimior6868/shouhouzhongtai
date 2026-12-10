@@ -31,7 +31,7 @@
 
 ## 下一步
 
-1. 负责人审阅 REQUIREMENTS、ROADMAP 和本轮设计文档，重点看 DECISIONS.md 的 ADR（全部是“提议”）和 DEPLOYMENT.md 的单机风险。
+1. 负责人审阅 REQUIREMENTS、ROADMAP 和本轮设计文档，DECISIONS.md 的 12 条 ADR 已全部批准（2026-12-10）；请继续看 DEPLOYMENT.md 的单机风险。
 2. 负责人提供这台电脑的配置（Q-31）、GitHub 私有仓库注册好后告知仓库名和管理员（Q-05），以及 Q-04 已有 Skill。
 3. 按 PLATFORM_RESEARCH.md §3 先做拼多多 R1、R2、R8、R12、R13 只读调研：负责人希望由 AI 在 Edge 里进入后台调研，负责人负责登录（另开线程进行）。
 4. P0-A-04 多多云/聚石塔部署形态待补。
@@ -88,7 +88,7 @@
 | ROADMAP.md | 草稿 v0.1 |
 | PROJECT_PROGRESS.md | 草稿 v0.1 |
 | REQUIREMENTS.md | 草稿 v0.1 |
-| DECISIONS.md | 草稿 v0.1 |
+| DECISIONS.md | v1.0，ADR-001~012 已批准（2026-12-10） |
 | CHANGE_REQUESTS.md | 骨架 v0.1 |
 | ISSUES.md | 骨架 v0.1 |
 | TEST_PLAN.md | 草稿 v0.1 |
