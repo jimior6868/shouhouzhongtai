@@ -1,0 +1,36 @@
+# 售后中台 中央服务（单机阶段，ADR-002）
+# 用法见 docs/install/WINDOWS_INSTALL.md。所有端口只绑定本机 127.0.0.1，不对外开放（C-11）。
+name: zhongtai
+
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: zt
+      POSTGRES_PASSWORD: ${ZT_DB_PASSWORD:?请在 .env 里设置 ZT_DB_PASSWORD}
+      POSTGRES_DB: ${ZT_DB_NAME:-zt_prod}
+    volumes:
+      - ${ZT_DATA_DIR:-./data}/postgres:/var/lib/postgresql/data
+    # 数据库不映射端口：只有 api 容器能连（C-11）。备份用 docker compose exec db pg_dump
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U zt -d ${ZT_DB_NAME:-zt_prod}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: ./backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ZT_DATABASE_URL: postgresql+psycopg://zt:${ZT_DB_PASSWORD}@db:5432/${ZT_DB_NAME:-zt_prod}
+      ZT_ENV: ${ZT_ENV:-prod}
+      ZT_DATA_DIR: /data
+      ZT_TIMEZONE: Asia/Shanghai
+    volumes:
+      - ${ZT_DATA_DIR:-./data}/files:/data
+    ports:
+      - "127.0.0.1:8000:8000"
